@@ -99,6 +99,8 @@ Catatan: folder `archive/` berisi versi lain `data_processing.py` dan `modeling.
 
 ## Menjalankan aplikasi
 
+Membutuhkan Python 3.11 atau lebih baru (hasil di artikel dibuat dengan Python 3.14). `requirements.txt` mengunci versi library yang dipakai untuk artikel agar angka dapat direproduksi.
+
 ```bash
 python -m venv venv
 source venv/bin/activate
