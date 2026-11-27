@@ -90,6 +90,10 @@ Dengan fitur default dan seed 42, silhouette tertinggi ada di k = 4 (0,293). Nil
 │   ├── history.py
 │   ├── modeling.py
 │   └── visualizations.py
+├── experiments/
+│   └── supplementary_experiments.py
+├── results/              # keluaran eksperimen tambahan (CSV)
+├── archive/              # versi lama, tidak dipakai aplikasi
 ├── test_pipeline.py
 ├── requirements.txt
 └── README.md
@@ -99,14 +103,36 @@ Catatan: folder `archive/` berisi versi lain `data_processing.py` dan `modeling.
 
 ## Menjalankan aplikasi
 
-Membutuhkan Python 3.11 atau lebih baru (hasil di artikel dibuat dengan Python 3.14). `requirements.txt` mengunci versi library yang dipakai untuk artikel agar angka dapat direproduksi.
+Membutuhkan **Python 3.12 atau lebih baru** (hasil di artikel dibuat dengan Python 3.14) dan koneksi internet untuk instalasi library. `requirements.txt` mengunci versi library yang dipakai untuk artikel agar angka dapat direproduksi. Dataset sudah disertakan di `data/`, jadi tidak perlu diunduh terpisah.
 
-```bash
-python -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-streamlit run app.py
-```
+1. Unduh repository (Code → Download ZIP) lalu ekstrak, atau `git clone`. Buka terminal di folder hasil ekstrak.
+2. Buat virtual environment dan install library:
+
+   macOS / Linux:
+
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate
+   pip install -r requirements.txt
+   ```
+
+   Windows (Command Prompt / PowerShell):
+
+   ```bat
+   python -m venv venv
+   venv\Scripts\activate
+   pip install -r requirements.txt
+   ```
+
+3. Jalankan aplikasi:
+
+   ```bash
+   streamlit run app.py
+   ```
+
+   Browser akan terbuka otomatis; jika tidak, buka http://localhost:8501. Hentikan dengan `Ctrl + C` di terminal.
+
+Saat membuka terminal baru, aktifkan kembali virtual environment (langkah `activate`) sebelum menjalankan perintah lain.
 
 ## Eksperimen tambahan (di luar dashboard)
 
