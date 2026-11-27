@@ -1,0 +1,292 @@
+Feature,Importance,Method
+num_reviews,0.12325461443609886,Native feature importance
+enrolled,0.11631090386100149,Native feature importance
+content: count,0.10086438138588989,Native feature importance
+schedule_total_hours,0.08653739006165487,Native feature importance
+rating,0.08082882834746982,Native feature importance
+weekly_effort_hours,0.050831086949355404,Native feature importance
+Satisfaction Rate,0.03666233354356852,Native feature importance
+Organization: University of Colorado Boulder,0.025966273138347307,Native feature importance
+Organization: L&T EduTech,0.02087843910838695,Native feature importance
+schedule_weeks,0.01489092750357718,Native feature importance
+Organization: Google,0.01446617141425101,Native feature importance
+Organization: IBM,0.013081521213823092,Native feature importance
+Organization: Google Cloud,0.010708837611363695,Native feature importance
+Organization: Johns Hopkins University,0.008344287304389162,Native feature importance
+Organization: Packt,0.007947658587761038,Native feature importance
+Organization: University of Michigan,0.0077363150461498,Native feature importance
+Organization: University of Illinois Urbana-Champaign,0.007421327514240518,Native feature importance
+Organization: SkillUp EdTech,0.006867804073759702,Native feature importance
+Organization: LearnQuest,0.006315229533402119,Native feature importance
+Organization: Stanford University,0.005991807525149512,Native feature importance
+Organization: DeepLearning.AI,0.00577538777545325,Native feature importance
+Organization: University of Toronto,0.005596202037724109,Native feature importance
+Organization: Microsoft,0.005455158093813821,Native feature importance
+content: type_Course series,0.005449606001304332,Native feature importance
+"Organization: University of California, Irvine",0.005421453873273909,Native feature importance
+Organization: Codio,0.005342946596207559,Native feature importance
+Organization: Rice University,0.005256881690069009,Native feature importance
+Organization: Duke University,0.005222798526225738,Native feature importance
+content: type_Module,0.005108692374639604,Native feature importance
+Organization: Banco Interamericano de Desarrollo,0.004775512803261901,Native feature importance
+Organization: University of California San Diego,0.004639007397898729,Native feature importance
+Organization: University of Colorado System,0.004308633218261113,Native feature importance
+Organization: Arizona State University,0.004187064803463172,Native feature importance
+Organization: Korea Advanced Institute of Science and Technology(KAIST),0.003977102453871087,Native feature importance
+"Organization: University of California, Davis",0.003923306035545339,Native feature importance
+Organization: LearnKartS,0.003601793375753774,Native feature importance
+Organization: EDUCBA,0.003376158004186773,Native feature importance
+Organization: Scrimba,0.0033375692265004172,Native feature importance
+Organization: University of Pennsylvania,0.0032568450803270002,Native feature importance
+Organization: Erasmus University Rotterdam,0.0032353461729726406,Native feature importance
+Organization: École Polytechnique,0.00297614849547424,Native feature importance
+Organization: Amazon Web Services,0.0028566612404608005,Native feature importance
+"Organization: University of California, Santa Cruz",0.0028107525621109855,Native feature importance
+Organization: Whizlabs,0.0027716372916091673,Native feature importance
+Organization: Imperial College London,0.002759189447396044,Native feature importance
+Organization: The State University of New York,0.002691026887458019,Native feature importance
+Organization: University of Virginia,0.0025959111084548564,Native feature importance
+Organization: University of Minnesota,0.002573835305800237,Native feature importance
+Organization: Board Infinity,0.0025295495822918617,Native feature importance
+Organization: Tecnológico de Monterrey,0.002385231667117956,Native feature importance
+Organization: École Polytechnique Fédérale de Lausanne,0.0023701430646212965,Native feature importance
+Organization: Starweaver,0.0023657256750787797,Native feature importance
+Organization: Meta,0.0023587486787169385,Native feature importance
+Organization: Coursera Instructor Network,0.0023208610754610077,Native feature importance
+Organization: Edureka,0.002271828015280668,Native feature importance
+Organization: Universidad Nacional Autónoma de México,0.0022317880890649552,Native feature importance
+Organization: Icahn School of Medicine at Mount Sinai,0.0021849916660164463,Native feature importance
+Organization: The University of Melbourne,0.0021561942492523307,Native feature importance
+Organization: Illinois Tech,0.0020660250009370035,Native feature importance
+Organization: Infosec,0.0020447520387032636,Native feature importance
+Organization: Vanderbilt University,0.002023483446379656,Native feature importance
+Organization: University of London,0.001985988657439688,Native feature importance
+Organization: Columbia University,0.0019459143428396763,Native feature importance
+Organization: Dartmouth College,0.0019421702118065846,Native feature importance
+Organization: Berklee,0.001916929042924864,Native feature importance
+Organization: New York University,0.0019041260082251273,Native feature importance
+Organization: SAS,0.001892654504534751,Native feature importance
+Organization: Rutgers the State University of New Jersey,0.0018110730729702775,Native feature importance
+Organization: Organization not found,0.0018050866194104524,Native feature importance
+Organization: Kennesaw State University,0.0017655217124887747,Native feature importance
+Organization: University of Amsterdam,0.0017090069048819223,Native feature importance
+Organization: University of Washington,0.001705462040284524,Native feature importance
+Organization: Northeastern University,0.0016850068718618596,Native feature importance
+Organization: Arm,0.0016299828511293927,Native feature importance
+Organization: Google - Spectrum Sharing,0.0016034748138083973,Native feature importance
+Organization: Queen Mary University of London,0.0015569567170736066,Native feature importance
+Organization: Politecnico di Milano,0.001545883082383399,Native feature importance
+Organization: The Hong Kong University of Science and Technology,0.0015131617191398955,Native feature importance
+Organization: ESSEC Business School,0.001492418276960222,Native feature importance
+Organization: EIT Digital,0.001446683167596096,Native feature importance
+Organization: Macquarie University,0.0013213235403051501,Native feature importance
+Organization: Emory University,0.001312291168061071,Native feature importance
+Organization: American Psychological Association,0.0012897920415266724,Native feature importance
+Organization: ISC2,0.0012540654536137984,Native feature importance
+Organization: MathWorks,0.0012395765165569479,Native feature importance
+Organization: University of Glasgow,0.0012360507031844079,Native feature importance
+Organization: Princeton University,0.0012302953196495954,Native feature importance
+Organization: Fractal Analytics,0.0012244189990664016,Native feature importance
+Organization: University of Florida,0.0012204491433806342,Native feature importance
+Organization: University of Leeds,0.0011815154051595719,Native feature importance
+"Organization: University of Maryland, College Park",0.0011648860476464655,Native feature importance
+Organization: Michigan State University,0.0011368990065862396,Native feature importance
+Organization: Intel,0.0011040038757569885,Native feature importance
+Organization: University of Geneva,0.001097678273403943,Native feature importance
+Organization: Tencent Cloud,0.0010961710634095762,Native feature importance
+Organization: IE Business School,0.0010756435353850302,Native feature importance
+Organization: University at Buffalo,0.0010667486801298962,Native feature importance
+Organization: Peking University,0.0010339347595475794,Native feature importance
+Organization: The University of Edinburgh,0.0010324862161532596,Native feature importance
+Organization: University of Alberta,0.001018194789550558,Native feature importance
+Organization: CertNexus,0.001001490229920038,Native feature importance
+Organization: Universiteit Leiden,0.0009890145415722205,Native feature importance
+Organization: Northwestern University,0.0009429572108142282,Native feature importance
+Organization: Technical University of Munich (TUM),0.0009300181398880118,Native feature importance
+Organization: Wesleyan University,0.0008832935234728699,Native feature importance
+Organization: The University of Sydney,0.0008780250373319761,Native feature importance
+Organization: Shanghai Jiao Tong University,0.0008732764972513457,Native feature importance
+Organization: Yale University,0.0008512500379164309,Native feature importance
+Organization: Università di Napoli Federico II,0.0008474660802744056,Native feature importance
+Organization: HPE Aruba Networking,0.0008157437561691783,Native feature importance
+Organization: MedCerts,0.0007900882184345361,Native feature importance
+Organization: National Taiwan University,0.0007752569299244124,Native feature importance
+Organization: University of Copenhagen,0.0007597086880577172,Native feature importance
+Organization: Georgia Institute of Technology,0.0007474742104461703,Native feature importance
+Organization: Lund University,0.0007470712536543441,Native feature importance
+Organization: Yonsei University,0.0007343963867367407,Native feature importance
+Organization: University of Cape Town,0.0007320830380772246,Native feature importance
+Organization: California Institute of the Arts,0.0007259036525683053,Native feature importance
+Organization: Ludwig-Maximilians-Universität München (LMU),0.0006804340003193103,Native feature importance
+Organization: National Academy of Sports Medicine,0.0006791847089609753,Native feature importance
+Organization: Epic Games,0.0006752558581150009,Native feature importance
+Organization: Universitat Autònoma de Barcelona,0.0006349016524786135,Native feature importance
+Organization: Red Hat,0.0006166329649207297,Native feature importance
+Organization: Splunk Inc.,0.0006093366915706042,Native feature importance
+Organization: University of Lausanne,0.0006037118515092967,Native feature importance
+"Organization: Automatic Data Processing, Inc. (ADP)",0.0006016471439474923,Native feature importance
+Organization: Cisco Learning and Certifications,0.0005898287113971835,Native feature importance
+Organization: The Museum of Modern Art,0.0005718497772604888,Native feature importance
+Organization: Eindhoven University of Technology,0.0005555837866608468,Native feature importance
+Organization: Novartis,0.0005517697989076394,Native feature importance
+Organization: O.P. Jindal Global University,0.0005242396775768477,Native feature importance
+Organization: INSEAD,0.0004998259103991674,Native feature importance
+Organization: Howard University,0.000497655943748862,Native feature importance
+Organization: Technical University of Denmark (DTU),0.0004937769033094165,Native feature importance
+Organization: University of Houston,0.0004934799922840246,Native feature importance
+Organization: Dell,0.00047973597471142487,Native feature importance
+Organization: Fred Hutchinson Cancer Center,0.00047419377151520126,Native feature importance
+Organization: Sungkyunkwan University,0.0004676408198049679,Native feature importance
+Organization: Siemens,0.000463126369351783,Native feature importance
+Organization: University of Rochester,0.00045993881691050204,Native feature importance
+Organization: Goodwill Industries International,0.0004531738250477774,Native feature importance
+Organization: Juniper Networks,0.00044353082777159707,Native feature importance
+Organization: IESE Business School,0.00044012802816975946,Native feature importance
+Organization: Palo Alto Networks,0.0004299272319918565,Native feature importance
+Organization: EDHEC Business School,0.0004273497230798953,Native feature importance
+Organization: Pohang University of Science and Technology(POSTECH),0.0004208920490950753,Native feature importance
+"Organization: Parsons School of Design, The New School",0.0004205541270819244,Native feature importance
+Organization: Fundação Instituto de Administração,0.00040041640765406123,Native feature importance
+Organization: GRAMMY GO,0.00039407096085244074,Native feature importance
+Organization: Institut Mines-Télécom,0.00039325043414023504,Native feature importance
+Organization: KodeKloud,0.00039139458554614915,Native feature importance
+Organization: Indian Institute for Human Settlements,0.0003901922897537915,Native feature importance
+Organization: Universidad de Palermo,0.00038732151461447456,Native feature importance
+Organization: Tableau Learning Partner,0.00038471195259039565,Native feature importance
+Organization: Interactive Brokers,0.00037563477139973404,Native feature importance
+Organization: Advancing Women in Tech,0.00036858839641941974,Native feature importance
+Organization: Alberta Machine Intelligence Institute,0.00036790237967061567,Native feature importance
+Organization: The University of Tokyo,0.0003657811849322047,Native feature importance
+Organization: ISAE-SUPAERO,0.0003628164128613857,Native feature importance
+Organization: University of Pittsburgh,0.00036090504176418284,Native feature importance
+Organization: Amazon,0.0003580589827894933,Native feature importance
+Organization: New York Institute of Finance,0.0003563245996713095,Native feature importance
+"Organization: Akamai Technologies, Inc.",0.0003560825100057473,Native feature importance
+Organization: University of Western Australia,0.0003556139007396741,Native feature importance
+Organization: Copenhagen Business School,0.0003404120460260967,Native feature importance
+Organization: University of Manchester,0.00033538560191592547,Native feature importance
+Organization: Utrecht University,0.0003250220896102346,Native feature importance
+Organization: École des Ponts ParisTech,0.0003236320330518245,Native feature importance
+Organization: Unilever,0.0003217318440616039,Native feature importance
+"Organization: Fortinet, Inc.",0.00030132346294105473,Native feature importance
+Organization: Genentech,0.0002885271211813803,Native feature importance
+Organization: Curtis Institute of Music,0.00028138985551459314,Native feature importance
+Organization: Digital Marketing Institute,0.00027760569806632257,Native feature importance
+Organization: Tsinghua University,0.0002762269632750682,Native feature importance
+Organization: Oracle,0.00027061166135747245,Native feature importance
+Organization: Alibaba Cloud Academy,0.000269357461723268,Native feature importance
+Organization: Deep Teaching Solutions,0.00026669536972167104,Native feature importance
+Organization: Tel Aviv University,0.00026533630564742227,Native feature importance
+Organization: Sapienza University of Rome,0.00026080708325785504,Native feature importance
+Organization: Yad Vashem,0.0002584978565938881,Native feature importance
+Organization: The Chinese University of Hong Kong,0.0002519267133127284,Native feature importance
+Organization: Hebrew University of Jerusalem,0.00025161625422863963,Native feature importance
+Organization: McMaster University,0.00025067578197733353,Native feature importance
+Organization: SAP,0.0002495195456588863,Native feature importance
+Organization: University of Arizona,0.00024822912392357164,Native feature importance
+Organization: Salesforce,0.0002476899527828718,Native feature importance
+Organization: American Museum of Natural History,0.00024365731672074126,Native feature importance
+Organization: Sciences Po,0.00023951798634611632,Native feature importance
+Organization: EC-Council,0.00023715988567527698,Native feature importance
+Organization: S.P. Jain Institute of Management and Research,0.00023549231450856414,Native feature importance
+Organization: Intuit,0.0002354673814524009,Native feature importance
+Organization: PepsiCo,0.0002308821900741414,Native feature importance
+Organization: Universidad Autónoma Metropolitana,0.00022310784073492946,Native feature importance
+Organization: Knowledge Accelerators,0.00021962163968952954,Native feature importance
+Organization: UNSW Sydney (The University of New South Wales),0.00021453558183983238,Native feature importance
+Organization: SoFi,0.00021189833350565695,Native feature importance
+Organization: Olay,0.00020898768238653822,Native feature importance
+Organization: University of New Mexico,0.0002086053317964127,Native feature importance
+Organization: Tally Education and Distribution Services Private Limited,0.00020807868469889578,Native feature importance
+"Organization: Birla Institute of Technology & Science, Pilani",0.0002048401719576348,Native feature importance
+Organization: Edge Impulse,0.00020154115058023945,Native feature importance
+Organization: American Council on Exercise,0.00019973865900494594,Native feature importance
+Organization: Databricks,0.00019912904793632774,Native feature importance
+Organization: Universitat de Barcelona,0.0001954504699068759,Native feature importance
+Organization: Association of International Certified Professional Accountants,0.00019161788279405952,Native feature importance
+Organization: IIT Bombay,0.000191274322409939,Native feature importance
+Organization: Pontificia Universidad Católica de Chile,0.00018970518949125575,Native feature importance
+Organization: FAIR Institute,0.00018800101402734467,Native feature importance
+Organization: HRCI,0.00018636556498252539,Native feature importance
+Organization: London Business School,0.0001838163914155915,Native feature importance
+Organization: Coursera,0.00018294879489504312,Native feature importance
+Organization: UiPath,0.00017624438439020946,Native feature importance
+Organization: National University of Singapore,0.0001754005930516015,Native feature importance
+Organization: Corporate Finance Institute,0.0001691996526724328,Native feature importance
+Organization: Check Point Software Technologies Ltd.,0.00016640985414020495,Native feature importance
+Organization: Ball State University,0.00016436087917737546,Native feature importance
+Organization: The George Washington University,0.00016280906161126262,Native feature importance
+Organization: Keller Williams,0.00016021552511139212,Native feature importance
+Organization: Exploratorium,0.0001512367640967018,Native feature importance
+Organization: Case Western Reserve University,0.00014981474373608093,Native feature importance
+Organization: Technion - Israel Institute of Technology,0.00014782191194234146,Native feature importance
+Organization: University of North Texas,0.00014750363046135768,Native feature importance
+Organization: NVIDIA,0.00014703672419799215,Native feature importance
+Organization: ISACA,0.00014597567709801645,Native feature importance
+Organization: PwC,0.00014335660898582618,Native feature importance
+"Organization: Nanyang Technological University, Singapore",0.0001426936248085103,Native feature importance
+Organization: Campus BBVA,0.00014185376426876668,Native feature importance
+Organization: Adobe,0.00014123791941066913,Native feature importance
+Organization: University of Virginia Darden School Foundation,0.0001406632518083044,Native feature importance
+Organization: Indian School of Business,0.00014015928859669165,Native feature importance
+Organization: Universidad Peruana de Ciencias Aplicadas,0.00013811363588108695,Native feature importance
+Organization: HubSpot Academy,0.00013110413370193483,Native feature importance
+Organization: CVS Health,0.00012884599360468908,Native feature importance
+Organization: JetBrains,0.00012778155424156618,Native feature importance
+Organization: VMware,0.00012740020354449724,Native feature importance
+Organization: Khalifa University,0.0001257763325266227,Native feature importance
+Organization: Carnegie Mellon University,0.00012574975329299973,Native feature importance
+Organization: Enviolo,0.00012266916513741817,Native feature importance
+Organization: IIMA - IIM Ahmedabad,0.00011847937386651979,Native feature importance
+Organization: HEC Paris,0.00011812666664981397,Native feature importance
+Organization: University of Nebraska,0.00011482923215597448,Native feature importance
+Organization: Aptly,0.00011263822146674256,Native feature importance
+Organization: Workday,0.00011011941489177302,Native feature importance
+Organization: MongoDB Inc.,0.00010845839315889888,Native feature importance
+Organization: The Linux Foundation,0.00010534755392630687,Native feature importance
+Organization: Voxy,0.00010106809191858104,Native feature importance
+Organization: Snowflake,9.84308464326558e-05,Native feature importance
+"Organization: University of California, Berkeley",9.65963601090345e-05,Native feature importance
+Organization: The University of Hong Kong,9.485860268720633e-05,Native feature importance
+Organization: Automation Anywhere,9.437420648537418e-05,Native feature importance
+Organization: Talend,9.372665575267776e-05,Native feature importance
+Organization: Amazon Ads,8.891895466243602e-05,Native feature importance
+Organization: Indian Institute of Science,8.761213805510431e-05,Native feature importance
+Organization: The University of Chicago,8.495856328358393e-05,Native feature importance
+Organization: King Abdullah University of Science and Technology,7.424294274136652e-05,Native feature importance
+Organization: Samsung,7.247943852882111e-05,Native feature importance
+Organization: ESCP Business School,7.194117023061999e-05,Native feature importance
+Organization: IMD - International Institute for Management Development,6.835439591202551e-05,Native feature importance
+Organization: École normale supérieure,6.526192402282123e-05,Native feature importance
+Organization: Capitals Coalition,6.406989303459881e-05,Native feature importance
+Organization: The University of North Carolina at Chapel Hill,6.403500461093722e-05,Native feature importance
+Organization: Università Bocconi,6.347136237826257e-05,Native feature importance
+Organization: Blue Prism,6.300459530726999e-05,Native feature importance
+Organization: West Virginia University,6.24578532974922e-05,Native feature importance
+Organization: Big Interview,6.104565471730818e-05,Native feature importance
+Organization: Coursera Project Network,5.4553298108978235e-05,Native feature importance
+Organization: USO,5.2663457631681736e-05,Native feature importance
+Organization: Moderna,5.247854656423465e-05,Native feature importance
+Organization: Liberty Mutual Insurance,5.1597229055594866e-05,Native feature importance
+Organization: The University of Notre Dame,5.0455322645956065e-05,Native feature importance
+Organization: University of Zurich,4.9945156372880916e-05,Native feature importance
+Organization: Indian Institute of Technology Guwahati,4.811704470484812e-05,Native feature importance
+Organization: Autodesk,4.630503154544419e-05,Native feature importance
+Organization: Universidad Austral,4.280912598267035e-05,Native feature importance
+Organization: ConsenSys Academy,4.277064838705677e-05,Native feature importance
+Organization: ROI Training,4.22992992239012e-05,Native feature importance
+Organization: Caltech,4.1267803983436836e-05,Native feature importance
+Organization: The Pennsylvania State University,3.9905494951859654e-05,Native feature importance
+Organization: Universidade de São Paulo,3.72936975351143e-05,Native feature importance
+Organization: PwC India,3.4371498804468494e-05,Native feature importance
+Organization: Xi'an Jiaotong University,3.379231170289226e-05,Native feature importance
+Organization: Morehouse College,3.3014774914284114e-05,Native feature importance
+Organization: Institute for the Future,3.26476780361169e-05,Native feature importance
+Organization: Measure What Matters,3.2394204889816866e-05,Native feature importance
+Organization: Tufts University,3.055309510765278e-05,Native feature importance
+Organization: United Cities and Local Governments of Africa,2.6583584707528298e-05,Native feature importance
+Organization: Cloudera,2.6353759729005983e-05,Native feature importance
+Organization: Qualcomm Academy,2.13869010832436e-05,Native feature importance
+Organization: Tinder,1.9366209305120467e-05,Native feature importance
+Organization: Osmosis,1.1494101543876288e-05,Native feature importance
+Organization: Atlassian,6.6737873143161405e-06,Native feature importance

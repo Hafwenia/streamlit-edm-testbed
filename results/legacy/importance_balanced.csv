@@ -1,0 +1,11 @@
+Feature,Importance,Method
+num_reviews,0.12325461443609886,Native feature importance
+enrolled,0.11631090386100149,Native feature importance
+content: count,0.10086438138588989,Native feature importance
+schedule_total_hours,0.08653739006165487,Native feature importance
+rating,0.08082882834746982,Native feature importance
+weekly_effort_hours,0.050831086949355404,Native feature importance
+Satisfaction Rate,0.03666233354356852,Native feature importance
+Organization: University of Colorado Boulder,0.025966273138347307,Native feature importance
+Organization: L&T EduTech,0.02087843910838695,Native feature importance
+schedule_weeks,0.01489092750357718,Native feature importance

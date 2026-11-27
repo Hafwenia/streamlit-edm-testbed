@@ -1,0 +1,11 @@
+Feature,Importance,Method
+num_reviews,0.12503015984630106,Native feature importance
+enrolled,0.1221179355345628,Native feature importance
+content: count,0.09732922126046842,Native feature importance
+schedule_total_hours,0.08613253407630612,Native feature importance
+rating,0.07831745344512442,Native feature importance
+weekly_effort_hours,0.04721700571771846,Native feature importance
+Satisfaction Rate,0.039521034328687296,Native feature importance
+Organization: L&T EduTech,0.01727206771430393,Native feature importance
+schedule_weeks,0.010751209601568482,Native feature importance
+Organization: DeepLearning.AI,0.010301022214390769,Native feature importance
